@@ -76,4 +76,6 @@ Then edit `AGENTS.md` in the project: stack, commands, conventions, domain notes
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+© 2026 Parth Solanki. Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) — see [LICENSE](LICENSE).
+
+Free to use and adapt for non-commercial purposes with credit to Parth Solanki; changes must be shared under the same license. Selling it or bundling it into a paid product is not allowed without permission.
